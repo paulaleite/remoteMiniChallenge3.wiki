@@ -1,1 +1,1 @@
-# Bem vindo a Política de Privacidade do Projeta!
+## Sinta-se seguro em nosso aplicativo. Ao criar um projeto, apenas guardamos as informações sobre o projeto e qualquer momento que quiser, você poderá excluí-lo, o que fará com que as informações sejam automaticamente excluidas do nosso servidor. Nós, do Projeta, não divulgaremos quaisquer informações sobre os projetos ou sobre os donos dos projetos.
