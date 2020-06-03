@@ -1,1 +1,0 @@
-Feel safe in our app. When creating a project, we only save information about the project and any time you want, you can delete it, which will cause the information to be automatically deleted from our server. We at Projeta will not disclose any information about the projects or about the project owners.## 
